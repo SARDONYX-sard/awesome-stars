@@ -2490,6 +2490,7 @@
 
 ## others 
 
+- [nvdriver/nvdriver](https://github.com/nvdriver/nvdriver) - 
 - [kevinheavey/bald](https://github.com/kevinheavey/bald) - The world's fastest linker 👨‍🦲
 - [DimitriFourny/vibeOS](https://github.com/DimitriFourny/vibeOS) - From-scratch arm64 OS in Rust with a desktop, written entirely by LLMs. Zero dependencies, 739 KiB kernel.
 - [Lemxy/WinRust](https://github.com/Lemxy/WinRust) - Windows shell replacement in Rust: taskbar, file manager, NTFS search, task manager, disk cleaner. One installer exe.
