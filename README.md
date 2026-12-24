@@ -1043,7 +1043,6 @@
 - [Ray-lea/Argus](https://github.com/Ray-lea/Argus) - 现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.
 - [nvdriver/nvdriver](https://github.com/nvdriver/nvdriver) - Clean-room Rust Linux kernel driver for NVIDIA GPUs (Maxwell through Blackwell) with stock 580/620 CUDA, NVML, Vulkan, and DRM/KMS compatibility
 - [kunobi-ninja/kache](https://github.com/kunobi-ninja/kache) - Zero-copy, content-addressed Rust build cache for Rust, C/C++ and more. No copies, no wasted disk
-- [kevinheavey/bald](https://github.com/kevinheavey/bald) - The world's fastest linker 🥚
 - [DimitriFourny/vibeOS](https://github.com/DimitriFourny/vibeOS) - From-scratch arm64 OS in Rust with a desktop, written entirely by LLMs. Zero dependencies, 739 KiB kernel.
 - [HuhDept/WinRust](https://github.com/HuhDept/WinRust) - Windows shell replacement in Rust: taskbar, file manager, NTFS search, task manager, disk cleaner. One installer exe.
 - [Tihvert/sekiro-coop](https://github.com/Tihvert/sekiro-coop) - Sekiro Together: online co-op mod for Sekiro: Shadows Die Twice (2-6 players, beta, buggy, open source)
